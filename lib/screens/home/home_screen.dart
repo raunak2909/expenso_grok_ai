@@ -4,11 +4,11 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 
-import '../providers/expense_provider.dart';
-import '../providers/theme_provider.dart';
-import '../widgets/expense_list.dart';
-import '../widgets/filter_dialog.dart';
-import 'add_expense_screen.dart';
+import '../../providers/expense_provider.dart';
+import '../../providers/theme_provider.dart';
+import '../../widgets/expense_list.dart';
+import '../../widgets/filter_dialog.dart';
+import '../add/add_expense_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

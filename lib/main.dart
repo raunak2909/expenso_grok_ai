@@ -1,7 +1,7 @@
 
 import 'package:expenso_grok_ai/providers/expense_provider.dart';
 import 'package:expenso_grok_ai/providers/theme_provider.dart';
-import 'package:expenso_grok_ai/screens/home_screen.dart';
+import 'package:expenso_grok_ai/screens/home/home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:provider/provider.dart';
